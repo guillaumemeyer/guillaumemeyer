@@ -9,5 +9,5 @@ More about me:
 - Living between 🥖 Paris and 🌴 Los Angeles.
 - My blog [The Opinionated Man](https://theopinionatedman.com).
 - Life-long [physics self-learner](https://www.youtube.com/watch?v=pyX8kQ-JzHI&list=PL6i60qoDQhQGaGbbg-4aSwXJvxOqO6o5e).
-- [Bach](https://www.youtube.com/@bach) and [Meshuggah](https://www.youtube.com/channel/UCxLbFcGicScOE07gwngd18g) afficionado.
+- [Bach](https://www.youtube.com/@bach) and [Meshuggah](https://www.youtube.com/channel/UCxLbFcGicScOE07gwngd18g) aficionado.
 - Connect with me on [X](https://x.com/guillaumemeyer) and [LinkedIn](https://www.linkedin.com/in/guillaumemeyer/).
